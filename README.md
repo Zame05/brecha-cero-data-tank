@@ -29,7 +29,7 @@
 [La ciudad debería probar primero, a pequeña escala, un programa de refuerzo para estudiantes de jornada nocturna y sabatina y para quienes vienen de hogares con baja escolaridad, con tutorías en horarios compatibles con el trabajo o el cuidado en casa, y acceso a internet y computador. Antes de ampliarlo, conviene comparar los resultados con grupos similares que no participen y no usar el modelo para clasificar o excluir estudiantes.]
 
 ## 🧠 Lo que aprendimos
-[Como estudiantes de análisis de datos, aprendimos que antes de sacar conclusiones hay que limpiar la información y revisar cuántos registros tiene cada grupo. También que una diferencia entre promedios no demuestra una causa, porque varios factores pueden ir juntos..]
+[Como estudiantes de análisis de datos, aprendimos que antes de sacar conclusiones hay que limpiar la información y revisar cuántos registros tiene cada grupo, verificando la estructuración de los datos. También que una diferencia entre promedios no demuestra una causa, porque varios factores pueden ir juntos y las variables analizadas son múltiples.]
 
 ---
 **Datos:** ver [`datos/README.md`](datos/README.md) para las fuentes y licencias.
