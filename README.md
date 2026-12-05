@@ -1,13 +1,13 @@
-# 🦈 [Nombre de nuestra startup] · Data Tank Medellín
+# 🦈 [Brecha cero] · Data Tank Medellín
 
 > ✏️ **Instrucciones:** este README es la cara de su proyecto. Reemplacen todo lo que está entre [corchetes]. Para editar: clic en el lápiz ✏️ arriba a la derecha › escriban › **Commit changes**. Borren este recuadro cuando terminen.
 
-**Encargo:** [Aire · Metro · Vías · Saber 11]
-**Equipo:** [@usuario1 (Capitán del repo) · @usuario2 (Domador de la IA) · @usuario3 (Analista) · @usuario4 (Anfitrión)]
+**Encargo:** [Saber 11]
+**Equipo:** [@zame05 (Capitán del repo) · @juliansabogalingenieria-spec (Domador de la IA) · @MaaCamii (Analista) · @jonathanbedoya117 (Anfitrión)]
 **Taller:** Data Tank · EstudIA · Universidad EAFIT · 5 de diciembre de 2026
 
 ## ❓ La pregunta
-[¿Qué queríamos responder? Una sola pregunta, clara.]
+[¿Qué factores del entorno afectan el resultado de las saber pro? Una sola pregunta, clara.]
 
 ## 💡 El hallazgo
 [La respuesta en una frase con su número. Ejemplo: "Un atropello tiene 7 veces más probabilidad de terminar con muertos que un choque."]
