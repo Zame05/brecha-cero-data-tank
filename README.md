@@ -7,7 +7,7 @@
 **Taller:** Data Tank · EstudIA · Universidad EAFIT · 5 de diciembre de 2026
 
 ## ❓ La pregunta
-[¿Qué factores del entorno afectan el resultado de las saber pro? Una sola pregunta, clara.]
+[¿Qué factores del entorno afectan el resultado de las saber pro?.]
 
 ## 💡 El hallazgo
 [En esta muestra del Saber 11 (no Saber Pro), el puntaje se asocia sobre todo con la educación de los padres, la edad, la jornada y las condiciones económicas del hogar, mientras que la diferencia entre colegios oficiales y no oficiales es pequeña, sin que esto demuestre causalidad."]
